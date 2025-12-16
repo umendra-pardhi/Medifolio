@@ -7,4 +7,23 @@
 2. http://[RASPEBERRY_PI_IP_ADDRESS]:5000/hidden/add-admin  e.g. http://10.32.241.180:5000/hidden/add-admin
 
 # Packages
+```bash
+pyfingerprint
+flask
+firebase-admin
+```
+# Project Setup
+
+```bash
+cd medifolio
+
+python3 -m venv venv
+
+source venv/bin/activate
+
 pip install pyfingerprint flask firebase-admin
+
+python main.py
+
+```
+
